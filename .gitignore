@@ -1,0 +1,17 @@
+# Kaggle competition data (download from the competition page)
+train.csv
+test.csv
+sample_submission.csv
+submission*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
